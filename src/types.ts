@@ -36,6 +36,18 @@ export interface TokenBucketOptions {
 }
 
 /**
+ * Configuration for the Sliding Window Counter rate limiter (Milestone 2).
+ */
+export interface SlidingWindowOptions {
+  /** Maximum number of requests allowed within a window. */
+  limit: number;
+  /** Window duration in milliseconds. */
+  windowMs: number;
+  /** Optional clock source in milliseconds (defaults to Date.now). */
+  now?: Clock;
+}
+
+/**
  * Minimal structural request shape compatible with Node's http.IncomingMessage
  * or framework requests without requiring external framework types.
  */
